@@ -1,1 +1,1 @@
-[Check out the OrienteerApp repository wiki.](https://github.com/OrienteerApp/OrienteerApp/wiki)
+[Check out the WhyJustRun wiki.](https://github.com/WhyJustRun/Core/wiki)
